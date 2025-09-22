@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Ensure root fills whole screen */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+/* Background container */
+.bck {
+  background-image: url('/image.png'); /* ✅ correct for public folder */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+  height: 100vh;
+  width: 100vw;
+  display: flex; /* optional if you want centering */
+  
+}
+
+    
+
+.signup {
+    margin: 0px;
+  height: 100%;
+  width: 100%;
+  border-radius: 20px;
+  color: #FFFFFF;
+  background-color: #5d9bff6e;
+  backdrop-filter: blur(5px);
+  box-shadow: 2px 2px 2px 1px #98cbee, -2px -2px 2px 1px #98cbee;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  grid-auto-rows: 80px;                  /* height of each row */
+  justify-items: center;                 /* center horizontally */
+  align-items: center;                   /* center vertically */
+  gap: 30px 1px;                        /* vertical and horizontal gap */
+  padding: 50px;                         /* distance from edges */
+  
+}
+
+button {
+  height: 50px;
+  width: 200px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background-color: transparent;
+  border: 3px solid white;
+  outline: none;
+  color: #FFFFFF;
+  cursor: pointer;
+   box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.4);
+
+}
+
+.e.e2.e4{
+    margin-left: 0%;
+    margin-right: 100%;
+}
+.e{
+    width: 50%;
+}
+.c:hover{
+    opacity: 0.78;
+}
+
+
+
